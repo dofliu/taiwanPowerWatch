@@ -1,6 +1,8 @@
 name: scrape-taipower-power
 
 # 每 15 分鐘抓台電全能源別即時資料(錯開整點尖峰，同 windfarmTaiwan 實測經驗)
+# 這個 workflow 只有台電步驟（genary 與電力供需）。沒有其他來源要拆出去，也沒有 backfill。
+# android-build 是另一個手動 workflow，不讀台電。
 on:
   schedule:
     - cron: "5,20,35,50 * * * *"
@@ -14,8 +16,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scrape:
-    runs-on: ubuntu-latest
+  taipower:
+    name: taipower
+    # 未設定變數時用 GitHub 代管的 runner。海外雲端對 service.taipower.com.tw 完成 TLS 之後
+    # 不回資料，www.taipower.com.tw 的 genary.json 則是 403。這一步會失敗，整次執行是紅的，
+    # 而且不會改寫 docs/*.json。
+    # 擁有者在台灣接上 runner 後，把 repository variable TAIPOWER_RUNS_ON 設成
+    # ["self-hosted","linux","taipower"]（與 windfarmTaiwan 相同的值）。見 README。
+    runs-on: ${{ fromJSON(vars.TAIPOWER_RUNS_ON || '["ubuntu-latest"]') }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
@@ -26,6 +35,8 @@ jobs:
       - name: Run scraper
         run: python taipower_power_scraper.py
       - name: Commit if changed
+        # 抓取失敗（上一步 exit 1）就不會執行：不把舊的 power_realtime.json 當成新資料 commit。
+        # 同一個資料時間也不寫檔，所以不會出現只改 updated 的 commit。
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
