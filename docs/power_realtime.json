@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-11T10:45:28+08:00",
- "source_time": "2026-12-11T10:40:00",
- "system_total_mw": 32269.8,
+ "updated": "2026-12-11T10:55:23+08:00",
+ "source_time": "2026-12-11T10:50:00",
+ "system_total_mw": 32109.7,
  "groups": {
   "lng": {
-   "mw": 15530.3,
+   "mw": 15484.1,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 6095.5,
+   "mw": 6094.3,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1150.2,
+   "mw": 1093.5,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 166.0,
+   "mw": 166.3,
    "cap_mw": 1551.7,
    "units": 11
   },
   "solar": {
-   "mw": 6179.1,
+   "mw": 6203.6,
    "cap_mw": 15525.9,
    "units": 21
   },
   "wind": {
-   "mw": 3885.2,
+   "mw": 3823.1,
    "cap_mw": 4187.1,
    "units": 31
   },
@@ -39,12 +39,12 @@
    "units": 51
   },
   "storage": {
-   "mw": -979.8,
+   "mw": -996.3,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 42.5,
+   "mw": 40.3,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,42 +101,42 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 11872.5,
+   "mw": 11839.8,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 3657.8,
+   "mw": 3644.3,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 4965.0,
+   "mw": 4960.4,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1130.5,
+   "mw": 1133.9,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 1150.2,
+   "mw": 1093.5,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 166.0,
+   "mw": 166.3,
    "group": "oil",
    "units": 11
   },
   "太陽能": {
-   "mw": 6179.1,
+   "mw": 6203.6,
    "group": "solar",
    "units": 21
   },
   "風力": {
-   "mw": 3885.2,
+   "mw": 3823.1,
    "group": "wind",
    "units": 31
   },
@@ -151,12 +151,12 @@
    "units": 11
   },
   "其它再生能源": {
-   "mw": 42.5,
+   "mw": 40.3,
    "group": "other_re",
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -979.8,
+   "mw": -996.3,
    "group": "storage",
    "units": 11
   }
