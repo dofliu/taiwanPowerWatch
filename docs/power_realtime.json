@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-11T15:54:48+08:00",
- "source_time": "2026-12-11T15:40:00",
- "system_total_mw": 31585.7,
+ "updated": "2026-12-11T16:21:33+08:00",
+ "source_time": "2026-12-11T16:10:00",
+ "system_total_mw": 31442.1,
  "groups": {
   "lng": {
-   "mw": 16739.9,
+   "mw": 16636.6,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 7102.4,
+   "mw": 7087.9,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1142.7,
+   "mw": 1087.9,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 167.0,
+   "mw": 166.8,
    "cap_mw": 1551.7,
    "units": 11
   },
   "solar": {
-   "mw": 825.0,
+   "mw": 728.8,
    "cap_mw": 15525.9,
    "units": 21
   },
   "wind": {
-   "mw": 4580.7,
+   "mw": 4514.6,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 283.7,
+   "mw": 305.9,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": 705.4,
+   "mw": 874.4,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 38.9,
+   "mw": 39.2,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,17 +101,17 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 12138.5,
+   "mw": 12083.2,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 4601.4,
+   "mw": 4553.4,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 5903.0,
+   "mw": 5888.5,
    "group": "coal",
    "units": 17
   },
@@ -121,37 +121,37 @@
    "units": 2
   },
   "汽電共生": {
-   "mw": 1142.7,
+   "mw": 1087.9,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 167.0,
+   "mw": 166.8,
    "group": "oil",
    "units": 11
   },
   "太陽能": {
-   "mw": 825.0,
+   "mw": 728.8,
    "group": "solar",
    "units": 21
   },
   "風力": {
-   "mw": 4580.7,
+   "mw": 4514.6,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 283.7,
+   "mw": 305.9,
    "group": "hydro",
    "units": 51
   },
   "儲能": {
-   "mw": 705.4,
+   "mw": 874.4,
    "group": "storage",
    "units": 11
   },
   "其它再生能源": {
-   "mw": 38.9,
+   "mw": 39.2,
    "group": "other_re",
    "units": 3
   },
