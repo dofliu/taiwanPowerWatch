@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-11T16:21:33+08:00",
- "source_time": "2026-12-11T16:10:00",
- "system_total_mw": 31442.1,
+ "updated": "2026-12-11T16:43:16+08:00",
+ "source_time": "2026-12-11T16:30:00",
+ "system_total_mw": 31392.9,
  "groups": {
   "lng": {
-   "mw": 16636.6,
+   "mw": 16684.1,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 7087.9,
+   "mw": 7090.4,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1087.9,
+   "mw": 1218.0,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 166.8,
+   "mw": 167.3,
    "cap_mw": 1551.7,
    "units": 11
   },
   "solar": {
-   "mw": 728.8,
+   "mw": 506.2,
    "cap_mw": 15525.9,
    "units": 21
   },
   "wind": {
-   "mw": 4514.6,
+   "mw": 4529.7,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 305.9,
+   "mw": 304.9,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": 874.4,
+   "mw": 852.1,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 39.2,
+   "mw": 40.2,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,57 +101,57 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 12083.2,
+   "mw": 12130.5,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 4553.4,
+   "mw": 4553.6,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 5888.5,
+   "mw": 5888.8,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1199.4,
+   "mw": 1201.6,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 1087.9,
+   "mw": 1218.0,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 166.8,
+   "mw": 167.3,
    "group": "oil",
    "units": 11
   },
   "太陽能": {
-   "mw": 728.8,
+   "mw": 506.2,
    "group": "solar",
    "units": 21
   },
   "風力": {
-   "mw": 4514.6,
+   "mw": 4529.7,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 305.9,
+   "mw": 304.9,
    "group": "hydro",
    "units": 51
   },
   "儲能": {
-   "mw": 874.4,
+   "mw": 852.1,
    "group": "storage",
    "units": 11
   },
   "其它再生能源": {
-   "mw": 39.2,
+   "mw": 40.2,
    "group": "other_re",
    "units": 3
   },
