@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-13T06:14:27+08:00",
- "source_time": "2026-12-13T06:00:00",
- "system_total_mw": 23392.6,
+ "updated": "2026-12-13T06:26:45+08:00",
+ "source_time": "2026-12-13T06:20:00",
+ "system_total_mw": 23563.1,
  "groups": {
   "lng": {
-   "mw": 15527.2,
+   "mw": 15708.8,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 6241.7,
+   "mw": 6179.3,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 613.8,
+   "mw": 617.9,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 179.5,
+   "mw": 179.2,
    "cap_mw": 1551.7,
    "units": 11
   },
@@ -29,22 +29,22 @@
    "units": 21
   },
   "wind": {
-   "mw": 974.5,
+   "mw": 966.5,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 99.6,
+   "mw": 101.0,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": -283.0,
+   "mw": -228.3,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 34.2,
+   "mw": 33.6,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,32 +101,32 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 12022.6,
+   "mw": 12186.9,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 3504.6,
+   "mw": 3521.9,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 5178.8,
+   "mw": 5090.0,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1062.9,
+   "mw": 1089.3,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 613.8,
+   "mw": 617.9,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 179.5,
+   "mw": 179.2,
    "group": "oil",
    "units": 11
   },
@@ -136,27 +136,27 @@
    "units": 21
   },
   "風力": {
-   "mw": 974.5,
+   "mw": 966.5,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 99.6,
+   "mw": 101.0,
    "group": "hydro",
    "units": 51
   },
   "儲能": {
-   "mw": 0.0,
+   "mw": 38.4,
    "group": "storage",
    "units": 11
   },
   "其它再生能源": {
-   "mw": 34.2,
+   "mw": 33.6,
    "group": "other_re",
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -283.0,
+   "mw": -266.7,
    "group": "storage",
    "units": 11
   }
