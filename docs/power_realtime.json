@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-23T00:26:16+08:00",
- "source_time": "2026-12-23T00:20:00",
- "system_total_mw": 25979.3,
+ "updated": "2026-12-23T00:39:34+08:00",
+ "source_time": "2026-12-23T00:30:00",
+ "system_total_mw": 25703.0,
  "groups": {
   "lng": {
-   "mw": 15371.7,
+   "mw": 15244.3,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 5420.9,
+   "mw": 5430.3,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 845.7,
+   "mw": 826.4,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 181.1,
+   "mw": 179.5,
    "cap_mw": 1551.7,
    "units": 11
   },
@@ -29,7 +29,7 @@
    "units": 21
   },
   "wind": {
-   "mw": 3283.2,
+   "mw": 3352.9,
    "cap_mw": 4187.1,
    "units": 31
   },
@@ -39,12 +39,12 @@
    "units": 51
   },
   "storage": {
-   "mw": 623.7,
+   "mw": 414.7,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 34.7,
+   "mw": 36.6,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,32 +101,32 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 11669.0,
+   "mw": 11507.5,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 3702.7,
+   "mw": 3736.8,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 4218.6,
+   "mw": 4226.9,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1202.3,
+   "mw": 1203.4,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 845.7,
+   "mw": 826.4,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 181.1,
+   "mw": 179.5,
    "group": "oil",
    "units": 11
   },
@@ -136,7 +136,7 @@
    "units": 21
   },
   "風力": {
-   "mw": 3283.2,
+   "mw": 3352.9,
    "group": "wind",
    "units": 31
   },
@@ -146,17 +146,17 @@
    "units": 51
   },
   "儲能": {
-   "mw": 641.3,
+   "mw": 441.8,
    "group": "storage",
    "units": 11
   },
   "其它再生能源": {
-   "mw": 34.7,
+   "mw": 36.6,
    "group": "other_re",
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -17.6,
+   "mw": -27.1,
    "group": "storage",
    "units": 11
   }
