@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26T05:24:49+08:00",
- "source_time": "2026-12-26T05:10:00",
- "system_total_mw": 22595.4,
+ "updated": "2026-12-26T05:54:36+08:00",
+ "source_time": "2026-12-26T05:40:00",
+ "system_total_mw": 22827.2,
  "groups": {
   "lng": {
-   "mw": 12390.0,
+   "mw": 12180.5,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 5860.5,
+   "mw": 6119.4,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1001.7,
+   "mw": 1006.8,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 305.6,
+   "mw": 305.0,
    "cap_mw": 1551.7,
    "units": 11
   },
@@ -29,22 +29,22 @@
    "units": 21
   },
   "wind": {
-   "mw": 3769.3,
+   "mw": 3924.1,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 209.2,
+   "mw": 213.4,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": -982.8,
+   "mw": -962.3,
    "cap_mw": 3470.4,
    "units": 22
   },
   "other_re": {
-   "mw": 41.9,
+   "mw": 40.3,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,32 +101,32 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 11418.3,
+   "mw": 11218.0,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 971.7,
+   "mw": 962.5,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 4733.5,
+   "mw": 4994.6,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1127.0,
+   "mw": 1124.8,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 1001.7,
+   "mw": 1006.8,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 305.6,
+   "mw": 305.0,
    "group": "oil",
    "units": 11
   },
@@ -136,12 +136,12 @@
    "units": 21
   },
   "風力": {
-   "mw": 3769.3,
+   "mw": 3924.1,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 209.2,
+   "mw": 213.4,
    "group": "hydro",
    "units": 51
   },
@@ -151,12 +151,12 @@
    "units": 11
   },
   "其它再生能源": {
-   "mw": 41.9,
+   "mw": 40.3,
    "group": "other_re",
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -982.8,
+   "mw": -962.3,
    "group": "storage",
    "units": 11
   }
