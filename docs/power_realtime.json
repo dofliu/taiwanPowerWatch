@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-28T06:54:40+08:00",
- "source_time": "2026-12-28T06:40:00",
- "system_total_mw": 24119.9,
+ "updated": "2026-12-28T07:11:34+08:00",
+ "source_time": "2026-12-28T07:00:00",
+ "system_total_mw": 24515.2,
  "groups": {
   "lng": {
-   "mw": 12306.3,
+   "mw": 12711.5,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 6439.2,
+   "mw": 6425.9,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1721.4,
+   "mw": 1721.6,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 317.3,
+   "mw": 318.7,
    "cap_mw": 1551.7,
    "units": 11
   },
   "solar": {
-   "mw": 23.6,
+   "mw": 42.7,
    "cap_mw": 15581.3,
    "units": 21
   },
   "wind": {
-   "mw": 3514.8,
+   "mw": 3493.3,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 279.3,
+   "mw": 278.7,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": -522.4,
+   "mw": -516.6,
    "cap_mw": 3469.4,
    "units": 22
   },
   "other_re": {
-   "mw": 40.4,
+   "mw": 39.4,
    "cap_mw": 68.0,
    "units": 3
   }
@@ -101,47 +101,47 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 11383.7,
+   "mw": 11583.1,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 922.6,
+   "mw": 1128.4,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 5303.3,
+   "mw": 5289.9,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1135.9,
+   "mw": 1136.0,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 1721.4,
+   "mw": 1721.6,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 317.3,
+   "mw": 318.7,
    "group": "oil",
    "units": 11
   },
   "太陽能": {
-   "mw": 23.6,
+   "mw": 42.7,
    "group": "solar",
    "units": 21
   },
   "風力": {
-   "mw": 3514.8,
+   "mw": 3493.3,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 279.3,
+   "mw": 278.7,
    "group": "hydro",
    "units": 51
   },
@@ -151,12 +151,12 @@
    "units": 11
   },
   "其它再生能源": {
-   "mw": 40.4,
+   "mw": 39.4,
    "group": "other_re",
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -522.4,
+   "mw": -516.6,
    "group": "storage",
    "units": 11
   }
