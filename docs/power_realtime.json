@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-28T06:11:28+08:00",
- "source_time": "2026-12-28T06:00:00",
- "system_total_mw": 23100.1,
+ "updated": "2026-12-28T06:24:15+08:00",
+ "source_time": "2026-12-28T06:10:00",
+ "system_total_mw": 23602.8,
  "groups": {
   "lng": {
-   "mw": 11599.1,
+   "mw": 11880.8,
    "cap_mw": 23606.2,
    "units": 41
   },
   "coal": {
-   "mw": 6345.4,
+   "mw": 6373.0,
    "cap_mw": 10258.6,
    "units": 19
   },
   "cogen": {
-   "mw": 1523.4,
+   "mw": 1709.1,
    "cap_mw": 627.3,
    "units": 1
   },
   "oil": {
-   "mw": 313.6,
+   "mw": 316.1,
    "cap_mw": 1551.7,
    "units": 11
   },
   "solar": {
-   "mw": 10.0,
+   "mw": 8.8,
    "cap_mw": 15581.3,
    "units": 21
   },
   "wind": {
-   "mw": 3507.7,
+   "mw": 3492.9,
    "cap_mw": 4187.1,
    "units": 31
   },
   "hydro": {
-   "mw": 292.2,
+   "mw": 300.1,
    "cap_mw": 2109.6,
    "units": 51
   },
   "storage": {
-   "mw": -531.7,
+   "mw": -518.4,
    "cap_mw": 3469.4,
    "units": 22
   },
@@ -101,47 +101,47 @@
  },
  "raw_types": {
   "燃氣": {
-   "mw": 10924.4,
+   "mw": 11194.6,
    "group": "lng",
    "units": 30
   },
   "民營電廠-燃氣": {
-   "mw": 674.7,
+   "mw": 686.2,
    "group": "lng",
    "units": 11
   },
   "燃煤": {
-   "mw": 5218.8,
+   "mw": 5250.7,
    "group": "coal",
    "units": 17
   },
   "民營電廠-燃煤": {
-   "mw": 1126.6,
+   "mw": 1122.3,
    "group": "coal",
    "units": 2
   },
   "汽電共生": {
-   "mw": 1523.4,
+   "mw": 1709.1,
    "group": "cogen",
    "units": 1
   },
   "燃料油": {
-   "mw": 313.6,
+   "mw": 316.1,
    "group": "oil",
    "units": 11
   },
   "太陽能": {
-   "mw": 10.0,
+   "mw": 8.8,
    "group": "solar",
    "units": 21
   },
   "風力": {
-   "mw": 3507.7,
+   "mw": 3492.9,
    "group": "wind",
    "units": 31
   },
   "水力": {
-   "mw": 292.2,
+   "mw": 300.1,
    "group": "hydro",
    "units": 51
   },
@@ -156,7 +156,7 @@
    "units": 3
   },
   "儲能負載(Energy Storage System Load)": {
-   "mw": -531.7,
+   "mw": -518.4,
    "group": "storage",
    "units": 11
   }
